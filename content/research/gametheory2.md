@@ -3,6 +3,7 @@ date = '2026-09-11'
 title = 'Game theory and Cryptography - Part 2'
 toc = true
 math = true 
+draft = true 
 +++
 Trong bài này ta sẽ bàn về các trò chơi có thông tin đầy đủ. Nhắc lại từ bài trước thì trò chơi có thông tin đầy đủ (**complete information game**) là dạng trò chơi mà tại đó các thông tin về số người chơi, tập hợp các hành động của mỗi người chơi và hàm thu hoạch của mỗi người chơi ứng với các chiến lược của trò chơi được công khai. Các người chơi sẽ đồng thời thực hiện hành động mà mình chọn và không ai biết người kia chọn gì cho tới khi có kết quả. 
 
