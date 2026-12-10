@@ -2,6 +2,7 @@
 date = '2026-11-12'
 title = 'Vài suy nghĩ về Oyasumi Punpun - 2.1'
 toc = true 
+draft = true
 +++
 
 

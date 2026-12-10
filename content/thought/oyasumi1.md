@@ -2,6 +2,7 @@
 date = '2026-11-01'
 title = 'Vài suy nghĩ về Oyasumi Punpun - 1'
 toc = true 
+draft = true
 +++
 
 Đây là lần thứ ba tôi quyết định đọc lại bộ truyện này. Hai lần trước đó chẳng đi tới đâu cả. Lần đầu tiên là khi tôi vừa lên cấp 3. Giai đoạn đó tôi có rất nhiều thời gian rảnh, một phần là do ảnh hưởng của dịch Covid nên trường tôi chuyển sang học Online. Thế là tôi dành phần lớn thời gian ở nhà để đọc truyện và lướt mạng xã hội. Khoảng thời gian đáng lẽ phải là đẹp nhất thời học sinh của tôi trôi qua tẻ nhạt như vậy. Tôi chọn đọc Oyasumi Punpun vào thời điểm ấy có lẽ là do “Hiệu ứng lời đồn”. 
